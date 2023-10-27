@@ -1,1 +1,1 @@
-Welcome to the Anatomy wiki!
+🚧 Das Anatomie-Wiki ist noch im Aufbau! 🚧
