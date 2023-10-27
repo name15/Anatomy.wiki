@@ -1,5 +1,5 @@
 # Oberflächliche Muskelschicht
-- Platysma
+- [[Platysma]]
 - M. strenocleidomastoideus
 
 # Mittlere Muskelschicht
